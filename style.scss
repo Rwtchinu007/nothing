@@ -1,0 +1,185 @@
+@font-face {
+  font-family: nothing;
+  src: url(./Nothing-font.ttf);
+}
+@font-face {
+  font-family: basic;
+  src: url(./korataki-basic.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  //   outline: 1px solid red;
+  //   background-color: black;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+main {
+  height: 100%;
+  width: 100%;
+  color: white;
+  nav {
+    height: 15%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    .logo {
+      width: fit-content;
+      // height: 100px;
+      padding: 1rem;
+      font-family: nothing;
+      background-color: black;
+      color: white;
+      img {
+        height: 80px;
+        width: 230px;
+        margin-right: 10px;
+      }
+      span {
+        letter-spacing: 1.5px;
+        font-size: 38px;
+        position: absolute;
+        top: 4%;
+        left: 5.5%;
+        background-clip: text;
+      }
+    }
+    .search {
+      input {
+        width: 300px;
+        height: 35px;
+        border-radius: 20px;
+        border: none;
+        padding: 0 15px;
+        font-size: 18px;
+        font-weight: 400;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+        position: absolute;
+        background-clip: text;
+        top: 4.25%;
+        color: rgb(237, 236, 236);
+      }
+      input::placeholder {
+        color: rgb(217, 217, 217);
+        font-size: 16px;
+        font-weight: 400;
+      }
+      input:focus {
+        outline: none;
+      }
+      img {
+        width: 300px;
+        // height: 50px;
+        margin-left: -30px;
+        cursor: pointer;
+      }
+    }
+    .search:hover input {
+      transform: scale(1.095);
+      transition: all 0.3s ease-in-out;
+    }
+    .options {
+      display: flex;
+      font-family: basic;
+      font-size: 16px;
+      cursor: pointer;
+      span {
+        position: absolute;
+        background-clip: text;
+      }
+      img {
+        width: 170px;
+        margin-right: 8px;
+      }
+      .one span {
+        top: 5.1%;
+        right: 34%;
+      }
+      .two span {
+        top: 5.1%;
+        right: 19%;
+      }
+      .three span {
+        top: 5.2%;
+        right: 4.3%;
+        font-size: 16.5;
+      }
+    }
+    span:hover {
+      transform: scale(1.1);
+      transition: all 0.3s ease-in-out;
+      color: transparent;
+    background: linear-gradient(270deg,rgb(0, 0, 0),rgb(82, 82, 82));
+    background-clip: text;
+    -webkit-text-stroke: 0.5px rgb(255, 255, 255);
+    }
+  }
+  section {
+    height: 85%;
+    background-image: url(./capture_20251019142046434.png);
+    background-size: cover;
+    background-position: center;
+    .black {
+      position: absolute;
+      top: 25%;
+      left: 60%;
+      rotate: -25deg;
+      img {
+        width: 210px;
+      }
+    }
+    .black:hover {
+      transform: scale(1.1);
+      transition: all 0.4s ease-in-out;
+      z-index: 10;
+    }
+    .white {
+      position: absolute;
+      top: 28%;
+      left: 66.8%;
+      rotate: -25deg;
+      img {
+        width: 230px;
+      }
+    }
+    .white:hover {
+      transform: scale(1.05);
+      transition: all 0.5s ease-in-out;
+    }
+    .big-text {
+      position: absolute;
+      top: 48%;
+      left: -2%;
+      font-family: basic;
+      color: rgb(153, 157, 156);
+      width: 60%;
+      font-size: 19px;
+      letter-spacing: 1.5px;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .big-text:hover {
+      color: transparent;
+      background: linear-gradient(90deg, #e1a765, #e52e71, #9b00ff);
+      transition: all 1s ease-in-out;
+      background-clip: text;
+    }
+    .small-text {
+      position: absolute;
+      top: 82%;
+      left: 4%;
+      font-family: nothing;
+      font-size: 25px;
+      letter-spacing: 3px;
+      color: rgb(205, 205, 205);
+    }
+  }
+}
